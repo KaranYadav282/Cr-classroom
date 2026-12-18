@@ -1,0 +1,6 @@
+{
+  "appId": "app.crclassroom.mobile",
+  "appName": "CR Classroom",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
